@@ -13,4 +13,6 @@ so tough
 
 Finally the exams are over and i can finally rest for 17 days for the least maximum
 about 45 % of my stress runs out in these days 
+soliton is coming for the placement drives and iam not well prepared, but iam gonna give it a shot by attempting the palcement drive 
+
 
