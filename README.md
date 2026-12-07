@@ -16,4 +16,5 @@ about 45 % of my stress runs out in these days
 soliton is coming for the placement drives and iam not well prepared, but iam gonna give it a shot by attempting the palcement drive 
 
 Career development starts now and Earning money in 2026 is tough but once i get the touch of earning the amount and i can figure that out and i'll get the best outcome 
+not selected in workhall and it's no good 
 
